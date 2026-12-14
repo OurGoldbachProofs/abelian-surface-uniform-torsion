@@ -1,0 +1,151 @@
+import Conjectures.Erdos.Merel2dAlbertType3Type4Exclusion
+import Conjectures.Erdos.Merel2dMinkowskiMod5AndLocalTorsionBound
+import Conjectures.Erdos.Merel2dQuaternionGramUnimodularSymplectic
+import Conjectures.Erdos.Merel2dRmBorelAlignmentNormMinimum
+import Conjectures.Erdos.Merel2dRmConductorFiltrationAndSnake
+import Conjectures.Erdos.Merel2dZarhinSliceLatticeIdentity
+import Conjectures.Erdos.MerelActionKernelIndex
+import Conjectures.Erdos.MerelCentralFullIntersection
+import Conjectures.Erdos.MerelEndomorphismInvariance
+import Conjectures.Erdos.MerelEndomorphismRank
+import Conjectures.Erdos.MerelEtaleAlgebra
+import Conjectures.Erdos.MerelFinitePointModel
+import Conjectures.Erdos.MerelFixedFieldDescent
+import Conjectures.Erdos.MerelFrobeniusEtale
+import Conjectures.Erdos.MerelFrobeniusFixed
+import Conjectures.Erdos.MerelFrobeniusMap
+import Conjectures.Erdos.MerelFrobeniusSupport
+import Conjectures.Erdos.MerelGeometricDetection
+import Conjectures.Erdos.MerelGeometricFactor
+import Conjectures.Erdos.MerelGeometricFiber
+import Conjectures.Erdos.MerelGeometricProjector
+import Conjectures.Erdos.MerelGeometricTorsion
+import Conjectures.Erdos.MerelLatticeDescent
+import Conjectures.Erdos.MerelLevelFieldDegree
+import Conjectures.Erdos.MerelMatrixUnitRows
+import Conjectures.Erdos.MerelMulDegree
+import Conjectures.Erdos.MerelMulEtale
+import Conjectures.Erdos.MerelMulFinite
+import Conjectures.Erdos.MerelPoincareRetraction
+import Conjectures.Erdos.MerelPointInjection
+import Conjectures.Erdos.MerelPrimeLevel
+import Conjectures.Erdos.MerelProjectorBaseChange
+import Conjectures.Erdos.MerelProjectorDescent
+import Conjectures.Erdos.MerelProjectorImage
+import Conjectures.Erdos.MerelProjectorTorsion
+import Conjectures.Erdos.MerelRationalKernel
+import Conjectures.Erdos.MerelSilverbergField
+import Conjectures.Erdos.MerelSimpleFactors
+import Conjectures.Erdos.MerelSplitExact
+import Conjectures.Erdos.MerelSubvarietyQuotient
+import Conjectures.Erdos.MerelThreeDivisionField
+import Conjectures.Erdos.MerelToricAction
+import Conjectures.Erdos.MerelTorsionExactImage
+import Conjectures.Erdos.MerelTwoReductions
+import Conjectures.Erdos.Ms15BailyBorelCyclotomicStrataAndZarhinSlice
+import Conjectures.Erdos.Ms15GlFqCardinalityAdelicCosetIndexAndZarhinMass
+import Conjectures.Erdos.Ms15HyperbolicRootGenerationAdjugateSpanAndM2Order
+import Conjectures.Erdos.Ms15MaximalCmGoodReductionWeilAndGaussianCyclic
+import Conjectures.Erdos.Ms15MoritaColumnIntersectionAndCommonMultiplicityLattice
+import Conjectures.Erdos.Ms15PrasadParahoricMassExponentsAndM1Finiteness
+
+#check Conjectures.Erdos.MerelActionKernelIndex
+#print axioms Conjectures.Erdos.MerelActionKernelIndex
+#check Conjectures.Erdos.MerelCentralFullIntersection
+#print axioms Conjectures.Erdos.MerelCentralFullIntersection
+#check Conjectures.Erdos.MerelEndomorphismInvariance
+#print axioms Conjectures.Erdos.MerelEndomorphismInvariance
+#check Conjectures.Erdos.MerelEndomorphismRank
+#print axioms Conjectures.Erdos.MerelEndomorphismRank
+#check Conjectures.Erdos.MerelEtaleAlgebra
+#print axioms Conjectures.Erdos.MerelEtaleAlgebra
+#check Conjectures.Erdos.MerelFinitePointModel
+#print axioms Conjectures.Erdos.MerelFinitePointModel
+#check Conjectures.Erdos.MerelFixedFieldDescent
+#print axioms Conjectures.Erdos.MerelFixedFieldDescent
+#check Conjectures.Erdos.MerelFrobeniusEtale
+#print axioms Conjectures.Erdos.MerelFrobeniusEtale
+#check Conjectures.Erdos.MerelFrobeniusFixed
+#print axioms Conjectures.Erdos.MerelFrobeniusFixed
+#check Conjectures.Erdos.MerelFrobeniusMap
+#print axioms Conjectures.Erdos.MerelFrobeniusMap
+#check Conjectures.Erdos.MerelFrobeniusSupport
+#print axioms Conjectures.Erdos.MerelFrobeniusSupport
+#check Conjectures.Erdos.MerelGeometricDetection
+#print axioms Conjectures.Erdos.MerelGeometricDetection
+#check Conjectures.Erdos.MerelGeometricFactor
+#print axioms Conjectures.Erdos.MerelGeometricFactor
+#check Conjectures.Erdos.MerelGeometricFiber
+#print axioms Conjectures.Erdos.MerelGeometricFiber
+#check Conjectures.Erdos.MerelGeometricProjector
+#print axioms Conjectures.Erdos.MerelGeometricProjector
+#check Conjectures.Erdos.MerelGeometricTorsion
+#print axioms Conjectures.Erdos.MerelGeometricTorsion
+#check Conjectures.Erdos.MerelLatticeDescent
+#print axioms Conjectures.Erdos.MerelLatticeDescent
+#check Conjectures.Erdos.MerelLevelFieldDegree
+#print axioms Conjectures.Erdos.MerelLevelFieldDegree
+#check Conjectures.Erdos.MerelMatrixUnitRows
+#print axioms Conjectures.Erdos.MerelMatrixUnitRows
+#check Conjectures.Erdos.MerelMulDegree
+#print axioms Conjectures.Erdos.MerelMulDegree
+#check Conjectures.Erdos.MerelMulEtale
+#print axioms Conjectures.Erdos.MerelMulEtale
+#check Conjectures.Erdos.MerelMulFinite
+#print axioms Conjectures.Erdos.MerelMulFinite
+#check Conjectures.Erdos.MerelPoincareRetraction
+#print axioms Conjectures.Erdos.MerelPoincareRetraction
+#check Conjectures.Erdos.MerelPointInjection
+#print axioms Conjectures.Erdos.MerelPointInjection
+#check Conjectures.Erdos.MerelPrimeLevel
+#print axioms Conjectures.Erdos.MerelPrimeLevel
+#check Conjectures.Erdos.MerelProjectorBaseChange
+#print axioms Conjectures.Erdos.MerelProjectorBaseChange
+#check Conjectures.Erdos.MerelProjectorDescent
+#print axioms Conjectures.Erdos.MerelProjectorDescent
+#check Conjectures.Erdos.MerelProjectorImage
+#print axioms Conjectures.Erdos.MerelProjectorImage
+#check Conjectures.Erdos.MerelProjectorTorsion
+#print axioms Conjectures.Erdos.MerelProjectorTorsion
+#check Conjectures.Erdos.MerelRationalKernel
+#print axioms Conjectures.Erdos.MerelRationalKernel
+#check Conjectures.Erdos.MerelSilverbergField
+#print axioms Conjectures.Erdos.MerelSilverbergField
+#check Conjectures.Erdos.MerelSimpleFactors
+#print axioms Conjectures.Erdos.MerelSimpleFactors
+#check Conjectures.Erdos.MerelSplitExact
+#print axioms Conjectures.Erdos.MerelSplitExact
+#check Conjectures.Erdos.MerelSubvarietyQuotient
+#print axioms Conjectures.Erdos.MerelSubvarietyQuotient
+#check Conjectures.Erdos.MerelThreeDivisionField
+#print axioms Conjectures.Erdos.MerelThreeDivisionField
+#check Conjectures.Erdos.MerelToricAction
+#print axioms Conjectures.Erdos.MerelToricAction
+#check Conjectures.Erdos.MerelTorsionExactImage
+#print axioms Conjectures.Erdos.MerelTorsionExactImage
+#check Conjectures.Erdos.MerelTwoReductions
+#print axioms Conjectures.Erdos.MerelTwoReductions
+#check Conjectures.Erdos.Merel2dAlbertType3Type4Exclusion
+#print axioms Conjectures.Erdos.Merel2dAlbertType3Type4Exclusion
+#check Conjectures.Erdos.Merel2dMinkowskiMod5AndLocalTorsionBound
+#print axioms Conjectures.Erdos.Merel2dMinkowskiMod5AndLocalTorsionBound
+#check Conjectures.Erdos.Merel2dQuaternionGramUnimodularSymplectic
+#print axioms Conjectures.Erdos.Merel2dQuaternionGramUnimodularSymplectic
+#check Conjectures.Erdos.Merel2dRmBorelAlignmentNormMinimum
+#print axioms Conjectures.Erdos.Merel2dRmBorelAlignmentNormMinimum
+#check Conjectures.Erdos.Merel2dRmConductorFiltrationAndSnake
+#print axioms Conjectures.Erdos.Merel2dRmConductorFiltrationAndSnake
+#check Conjectures.Erdos.Merel2dZarhinSliceLatticeIdentity
+#print axioms Conjectures.Erdos.Merel2dZarhinSliceLatticeIdentity
+#check Conjectures.Erdos.Ms15BailyBorelCyclotomicStrataAndZarhinSlice
+#print axioms Conjectures.Erdos.Ms15BailyBorelCyclotomicStrataAndZarhinSlice
+#check Conjectures.Erdos.Ms15GlFqCardinalityAdelicCosetIndexAndZarhinMass
+#print axioms Conjectures.Erdos.Ms15GlFqCardinalityAdelicCosetIndexAndZarhinMass
+#check Conjectures.Erdos.Ms15HyperbolicRootGenerationAdjugateSpanAndM2Order
+#print axioms Conjectures.Erdos.Ms15HyperbolicRootGenerationAdjugateSpanAndM2Order
+#check Conjectures.Erdos.Ms15MaximalCmGoodReductionWeilAndGaussianCyclic
+#print axioms Conjectures.Erdos.Ms15MaximalCmGoodReductionWeilAndGaussianCyclic
+#check Conjectures.Erdos.Ms15MoritaColumnIntersectionAndCommonMultiplicityLattice
+#print axioms Conjectures.Erdos.Ms15MoritaColumnIntersectionAndCommonMultiplicityLattice
+#check Conjectures.Erdos.Ms15PrasadParahoricMassExponentsAndM1Finiteness
+#print axioms Conjectures.Erdos.Ms15PrasadParahoricMassExponentsAndM1Finiteness
