@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms15BailyBorelCyclotomicStrataAndZarhinSlice.lean": "78fc523f5bf1f8d7fd24e984dd01ebf485c01e57c3669da257a4b97bf40fe06e"
+  },
+  "harvested_at": "2026-12-17T19:55:39Z",
+  "module": "Conjectures.Erdos.Ms15BailyBorelCyclotomicStrataAndZarhinSlice",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/blob/06b888500756a25e94f4f8ad4b43a9bbd278800c/paper_yau_journal/main.tex#L335-L571",
+  "task_id": "L-erdos-ms15-baily-borel-cyclotomic-strata-and-zarhin-slice",
+  "upstream_commit": "5073afbdcbc690e21f4e0cd0e6479e0d98fb5a1f"
+}
