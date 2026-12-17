@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms15MaximalCmGoodReductionWeilAndGaussianCyclic.lean": "71c9f64f79dee80bfd08b2cfa6439ffe120e1dc6acb3adb56c91d1507532175f"
+  },
+  "harvested_at": "2026-12-17T19:55:40Z",
+  "module": "Conjectures.Erdos.Ms15MaximalCmGoodReductionWeilAndGaussianCyclic",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/blob/06b888500756a25e94f4f8ad4b43a9bbd278800c/paper_yau_journal/main.tex#L1896-L1964",
+  "task_id": "L-erdos-ms15-maximal-cm-good-reduction-weil-and-gaussian-cyclic",
+  "upstream_commit": "5073afbdcbc690e21f4e0cd0e6479e0d98fb5a1f"
+}
