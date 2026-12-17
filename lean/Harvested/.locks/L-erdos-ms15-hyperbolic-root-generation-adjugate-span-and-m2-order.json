@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms15HyperbolicRootGenerationAdjugateSpanAndM2Order.lean": "b998fcd213033e92b862e645f5b546c56c4f64f54ef821bbf12d9d9ee56eb4ff"
+  },
+  "harvested_at": "2026-12-17T19:55:40Z",
+  "module": "Conjectures.Erdos.Ms15HyperbolicRootGenerationAdjugateSpanAndM2Order",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/blob/06b888500756a25e94f4f8ad4b43a9bbd278800c/paper_yau_journal/main.tex#L1273-L1538",
+  "task_id": "L-erdos-ms15-hyperbolic-root-generation-adjugate-span-and-m2-order",
+  "upstream_commit": "5073afbdcbc690e21f4e0cd0e6479e0d98fb5a1f"
+}
