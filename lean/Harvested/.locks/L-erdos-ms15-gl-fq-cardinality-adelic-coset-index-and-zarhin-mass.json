@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms15GlFqCardinalityAdelicCosetIndexAndZarhinMass.lean": "368374a6a9c032913734f7826f956c2fa26058c2033fbf520bba362ba7d4ea11"
+  },
+  "harvested_at": "2026-12-17T19:55:40Z",
+  "module": "Conjectures.Erdos.Ms15GlFqCardinalityAdelicCosetIndexAndZarhinMass",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/blob/06b888500756a25e94f4f8ad4b43a9bbd278800c/paper_yau_journal/main.tex#L572-L818",
+  "task_id": "L-erdos-ms15-gl-fq-cardinality-adelic-coset-index-and-zarhin-mass",
+  "upstream_commit": "5073afbdcbc690e21f4e0cd0e6479e0d98fb5a1f"
+}

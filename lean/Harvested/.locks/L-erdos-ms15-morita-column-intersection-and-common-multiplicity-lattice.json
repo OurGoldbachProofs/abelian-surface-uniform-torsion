@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms15MoritaColumnIntersectionAndCommonMultiplicityLattice.lean": "805cc66d8167aa52cafacb0f3cc8dd16b7ac6bd8758f866f1948b8b1600f11f7"
+  },
+  "harvested_at": "2026-12-17T19:55:40Z",
+  "module": "Conjectures.Erdos.Ms15MoritaColumnIntersectionAndCommonMultiplicityLattice",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/blob/06b888500756a25e94f4f8ad4b43a9bbd278800c/paper_yau_journal/main.tex#L1687-L1810",
+  "task_id": "L-erdos-ms15-morita-column-intersection-and-common-multiplicity-lattice",
+  "upstream_commit": "5073afbdcbc690e21f4e0cd0e6479e0d98fb5a1f"
+}
