@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Erdos/Ms15PrasadParahoricMassExponentsAndM1Finiteness.lean": "ad428cab77d81fca4c0bdbadfdc0ac7aded94003497890e078109118d8d6a74c"
+  },
+  "harvested_at": "2026-12-17T19:55:40Z",
+  "module": "Conjectures.Erdos.Ms15PrasadParahoricMassExponentsAndM1Finiteness",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/blob/06b888500756a25e94f4f8ad4b43a9bbd278800c/paper_yau_journal/main.tex#L819-L1272",
+  "task_id": "L-erdos-ms15-prasad-parahoric-mass-exponents-and-m1-finiteness",
+  "upstream_commit": "5073afbdcbc690e21f4e0cd0e6479e0d98fb5a1f"
+}
